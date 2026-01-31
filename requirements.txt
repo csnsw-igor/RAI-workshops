@@ -5,3 +5,4 @@ python-dotenv
 ipython
 ipykernel
 django
+nbconvert>=7.17.0 # not directly required, pinned by Snyk to avoid a vulnerability
